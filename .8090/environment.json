@@ -1,0 +1,16 @@
+{
+  "name": "Next.js hello-world example",
+  "install": "corepack enable && cd examples/hello-world && pnpm install",
+  "terminals": [
+    {
+      "name": "hello-world-dev",
+      "command": "cd examples/hello-world && pnpm dev"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
