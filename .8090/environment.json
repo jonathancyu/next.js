@@ -1,6 +1,5 @@
 {
   "name": "Next.js hello-world example",
-  "description": "Serves the examples/hello-world Next.js app from this repository.",
   "install": "corepack enable && cd examples/hello-world && pnpm install",
   "terminals": [
     {
