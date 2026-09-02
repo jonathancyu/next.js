@@ -1,0 +1,6 @@
+{
+  "name": "next.js workspace",
+  "ports": [
+    { "name": "frontend", "port": 3000 }
+  ]
+}
