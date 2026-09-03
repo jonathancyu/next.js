@@ -1,0 +1,5 @@
+{
+  "name": "QA inline experiment",
+  "install": "echo SF_QA_INSTALL_OK_20260903",
+  "start": "echo SF_QA_START_FAIL_20260903 && exit 37"
+}
