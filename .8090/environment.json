@@ -1,5 +1,5 @@
 {
   "name": "QA inline experiment",
-  "install": "echo SF_QA_INSTALL_OK_20260903",
-  "start": "echo SF_QA_START_OK_20260903; sleep 15"
+  "install": "bash .8090/install.sh",
+  "start": "bash .8090/start.sh"
 }
