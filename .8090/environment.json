@@ -1,0 +1,19 @@
+{
+  "name": "Redux example: frontend and API",
+  "image": "node:22-bookworm",
+  "install": "npm --prefix examples/with-redux ci --workspaces=false --no-audit --no-fund",
+  "terminals": [
+    {
+      "name": "frontend",
+      "command": "cd examples/with-redux && WORKSPACE_SERVICE=frontend npm run dev -- --hostname 0.0.0.0 --port 3000"
+    },
+    {
+      "name": "backend",
+      "command": "cd examples/with-redux && WORKSPACE_SERVICE=backend npm run dev -- --hostname 0.0.0.0 --port 3001"
+    }
+  ],
+  "ports": [
+    { "name": "frontend", "port": 3000 },
+    { "name": "backend", "port": 3001 }
+  ]
+}
